@@ -6,3 +6,4 @@
 * 1 х модуль bluetooth SPP-C
 2. Видео по адресу: 
 3. Схема подключения:
+![Схема подключения](https://github.com/dbprof/caterpillar-platform/blob/master/caterpillar-platform.png)
